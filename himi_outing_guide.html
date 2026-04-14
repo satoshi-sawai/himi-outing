@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5/13 氷見ランチオフ会</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; background: #f0f7ff; color: #333; }
+
+    .header {
+      background: linear-gradient(135deg, #1a6ea8 0%, #2a9d8f 100%);
+      color: white; text-align: center; padding: 24px 16px 20px;
+    }
+    .header .date { font-size: 13px; opacity: 0.85; margin-bottom: 6px; }
+    .header h1 { font-size: 22px; font-weight: 900; letter-spacing: 1px; }
+
+    .container { max-width: 600px; margin: 0 auto; padding: 16px 12px 40px; }
+
+    .label {
+      font-size: 14px; font-weight: 800; color: #1a6ea8;
+      border-left: 4px solid #2a9d8f; padding-left: 8px;
+      margin: 20px 0 10px;
+    }
+
+    /* マップ */
+    .map-wrap {
+      background: white; border-radius: 14px; padding: 14px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06); overflow-x: auto;
+    }
+    .map-wrap svg { display: block; margin: 0 auto; }
+    .map-note { text-align: center; font-size: 10px; color: #bbb; margin-top: 6px; }
+
+    /* カフェリスト */
+    .cafe {
+      background: white; border-radius: 12px; padding: 12px 14px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06); margin-bottom: 10px;
+      display: flex; align-items: flex-start; gap: 10px;
+    }
+    .cafe-icon { font-size: 22px; min-width: 28px; text-align: center; padding-top: 2px; }
+    .cafe-body { flex: 1; }
+    .cafe-name { font-size: 15px; font-weight: 800; margin-bottom: 2px; }
+    .cafe-desc { font-size: 12px; color: #666; line-height: 1.5; }
+    .cafe-desc a { color: #1a6ea8; font-weight: 700; text-decoration: none; }
+    .cafe-warn { font-size: 11px; color: #b45309; }
+    .cafe-ng { font-size: 11px; color: #c0392b; }
+
+    /* インフォ */
+    .info-box {
+      background: white; border-radius: 14px; padding: 14px 16px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06); font-size: 13px; line-height: 1.8; color: #555;
+    }
+    .info-box a { color: #1a6ea8; font-weight: 700; text-decoration: none; }
+    .info-box strong { color: #333; }
+    .fare { background: #fff3e0; color: #b45309; border-radius: 12px; padding: 1px 7px; font-size: 12px; font-weight: 700; }
+
+    .footer { text-align: center; padding: 14px; font-size: 11px; color: #bbb; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <div class="date">2025年5月13日（水）</div>
+  <h1>氷見ランチオフ会</h1>
+</div>
+
+<div class="container">
+
+  <!-- ランチ -->
+  <div class="label">🍣 ランチ</div>
+  <div class="cafe">
+    <div class="cafe-icon">🍣</div>
+    <div class="cafe-body">
+      <div class="cafe-name">松葉寿司</div>
+      <div class="cafe-desc">
+        氷見駅から徒歩11分 ／ 駐車場あり（満車時→<a href="https://maps.google.com/?q=氷見郵便局+富山県氷見市" target="_blank">氷見郵便局前 無料P</a>）<br>
+        <a href="https://maps.google.com/?q=松葉寿司+富山県氷見市丸の内7-21" target="_blank">📌 Googleマップ</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- マップ -->
+  <div class="label">🗺 位置マップ</div>
+  <div class="map-wrap">
+    <svg width="560" height="340" viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="560" height="340" fill="#e8f4fb" rx="10"/>
+      <!-- 海 -->
+      <path d="M0,165 Q70,150 140,163 Q210,176 280,162 Q350,148 420,160 Q490,170 560,157 L560,340 L0,340 Z" fill="#a8d8ea" opacity="0.5"/>
+      <text x="280" y="308" text-anchor="middle" font-size="13" fill="#5a9ab5" font-weight="bold">富 山 湾</text>
+      <text x="280" y="326" text-anchor="middle" font-size="10" fill="#7db8d0">← 晴れれば立山連峰 →</text>
+      <!-- 道路 -->
+      <line x1="130" y1="20" x2="130" y2="280" stroke="#c8d8e8" stroke-width="8" stroke-linecap="round"/>
+      <line x1="50" y1="115" x2="510" y2="115" stroke="#c8d8e8" stroke-width="8" stroke-linecap="round"/>
+
+      <!-- 氷見駅 -->
+      <rect x="405" y="95" width="100" height="40" rx="8" fill="#1a6ea8" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.2))"/>
+      <text x="455" y="113" text-anchor="middle" font-size="11" fill="white" font-weight="bold">🚉 氷見駅</text>
+      <text x="455" y="127" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.8)">JR氷見線</text>
+
+      <!-- 松葉寿司 -->
+      <rect x="250" y="95" width="108" height="40" rx="8" fill="#e05a8a" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.2))"/>
+      <text x="304" y="113" text-anchor="middle" font-size="11" fill="white" font-weight="bold">🍣 松葉寿司</text>
+      <text x="304" y="127" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.8)">徒歩11分</text>
+      <path d="M405,115 L363,115" stroke="#888" stroke-width="1.5" stroke-dasharray="4,3" fill="none" marker-end="url(#a)"/>
+
+      <!-- 島津福寿堂 -->
+      <rect x="45" y="95" width="115" height="40" rx="8" fill="#2a9d8f" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.2))"/>
+      <text x="102" y="110" text-anchor="middle" font-size="10" fill="white" font-weight="bold">🍦 島津福寿堂</text>
+      <text x="102" y="126" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.8)">商店街 ／ 徒歩3〜5分</text>
+
+      <!-- ひみ番屋街 -->
+      <rect x="38" y="38" width="115" height="38" rx="8" fill="#1a6ea8" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.2))"/>
+      <text x="95" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="bold">🛍 ひみ番屋街</text>
+      <text x="95" y="68" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.8)">車5分 ／ 100円バス</text>
+
+      <!-- ソラトキ -->
+      <rect x="320" y="38" width="128" height="38" rx="8" fill="#7c4dbd" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.2))"/>
+      <text x="384" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="bold">🏛 ソラトキ</text>
+      <text x="384" y="68" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.8)">海浜植物園4F ／ 車5〜8分</text>
+
+      <!-- ザブーン -->
+      <rect x="65" y="210" width="120" height="38" rx="8" fill="#1a6ea8" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.2))"/>
+      <text x="125" y="226" text-anchor="middle" font-size="10" fill="white" font-weight="bold">🌊 ザブーン</text>
+      <text x="125" y="240" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.8)">島尾 ／ 車10〜15分</text>
+
+      <!-- バス線 -->
+      <path d="M455,136 Q455,160 380,160 Q280,160 220,140" stroke="#f0a500" stroke-width="2" stroke-dasharray="6,3" fill="none"/>
+      <text x="340" y="155" text-anchor="middle" font-size="9" fill="#b45309" font-weight="bold">🚌100円バス</text>
+
+      <defs><marker id="a" markerWidth="5" markerHeight="5" refX="3" refY="3" orient="auto"><path d="M0,0 L5,3 L0,5Z" fill="#888"/></marker></defs>
+
+      <!-- N -->
+      <g transform="translate(525,32)">
+        <circle cx="0" cy="0" r="15" fill="white" stroke="#ccc" stroke-width="1"/>
+        <text x="0" y="4" text-anchor="middle" font-size="11" fill="#1a6ea8" font-weight="bold">N</text>
+        <path d="M0,-13 L2.5,-6 L0,-9 L-2.5,-6 Z" fill="#1a6ea8"/>
+      </g>
+    </svg>
+    <div class="map-note">※ おおよその位置イメージです</div>
+  </div>
+
+  <!-- カフェ候補 -->
+  <div class="label">☕ カフェ候補（どこ行く？）</div>
+
+  <div class="cafe">
+    <div class="cafe-icon">🍦</div>
+    <div class="cafe-body">
+      <div class="cafe-name">① 島津福寿堂</div>
+      <div class="cafe-desc">
+        老舗のソフトクリーム。暖かければ食べ歩きに！<br>
+        <a href="https://maps.google.com/?q=島津福寿堂+富山県氷見市比美町5-15" target="_blank">📌 Googleマップ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cafe">
+    <div class="cafe-icon">🛍</div>
+    <div class="cafe-body">
+      <div class="cafe-name">② ひみ番屋街</div>
+      <div class="cafe-desc">
+        お茶もお土産もまとめて。足湯もあるよ<br>
+        <a href="https://maps.google.com/?q=ひみ番屋街+富山県氷見市北大町25-5" target="_blank">📌 Googleマップ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cafe">
+    <div class="cafe-icon">🏛</div>
+    <div class="cafe-body">
+      <div class="cafe-name">③ seaside cafe ソラトキ（海浜植物園4F）</div>
+      <div class="cafe-desc">
+        富山湾×立山の絶景パノラマ。ガレットが美味しい<br>
+        <a href="https://maps.google.com/?q=氷見海浜植物園+富山県氷見市" target="_blank">📌 Googleマップ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cafe">
+    <div class="cafe-icon">🌊</div>
+    <div class="cafe-body">
+      <div class="cafe-name">④ The Boon（ザブーン）</div>
+      <div class="cafe-desc">
+        海を目の前に。天気がよければ最高のロケーション<br>
+        <span class="cafe-warn">⚠️ 不定休あり → <a href="https://www.instagram.com/__theboon__/" target="_blank">Instagram</a>で要確認</span><br>
+        <a href="https://maps.google.com/?q=The+Boon+富山県氷見市島尾1774" target="_blank">📌 Googleマップ</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- アクセス -->
+  <div class="label">🚌🚗 アクセス</div>
+  <div class="info-box">
+    <strong>🚉 電車の方</strong>：JR氷見線 → 氷見駅下車。着いたら連絡を！車でお迎えに行きます🚗<br>
+    <strong>🚌 バス</strong>：加越能バス 市街地周遊バス <span class="fare">どこでも100円</span>（<a href="https://www.kaetsunou.co.jp/regular/himi-banyagai/" target="_blank">時刻表</a>）<br>
+    <strong>🚗 車の方</strong>：能越道 氷見ICから約10分。松葉寿司に駐車場あり。満車なら<a href="https://maps.google.com/?q=氷見郵便局+富山県氷見市" target="_blank">氷見郵便局前の無料P</a>へ
+  </div>
+
+</div>
+
+<div class="footer">🐡 氷見で楽しい時間を！</div>
+
+</body>
+</html>
